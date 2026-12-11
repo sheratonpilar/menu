@@ -2,14 +2,14 @@
  "carta": {
   "id": "la-federala",
   "nombre": "La Federala",
-  "tema": "lf",
+  "tema": "dg",
   "logo": "la-federala.svg",
   "idiomas": [
    "es",
    "en",
    "pt"
   ],
-  "actualizado": "2026-12-11T17:05:38.955Z",
+  "actualizado": "2026-12-11T17:10:07.842Z",
   "ver_tambien": "",
   "descripcion": {
    "es": "El estilo único del campo argentino.",
