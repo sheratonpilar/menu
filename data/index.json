@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T17:06:51.881Z",
+ "actualizado": "2026-12-11T17:10:36.739Z",
  "cartas": [
   {
    "id": "don-giovanni",
@@ -20,7 +20,7 @@
   {
    "id": "la-federala",
    "nombre": "La Federala",
-   "tema": "lf",
+   "tema": "dg",
    "logo": "la-federala.svg",
    "orden": 3,
    "items": 277
