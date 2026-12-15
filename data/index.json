@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T17:10:36.739Z",
+ "actualizado": "2026-12-15T20:49:48.850Z",
  "cartas": [
   {
    "id": "don-giovanni",
@@ -19,11 +19,11 @@
   },
   {
    "id": "la-federala",
-   "nombre": "La Federala",
+   "nombre": "La Federala Parrilla",
    "tema": "dg",
    "logo": "la-federala.svg",
    "orden": 3,
-   "items": 277
+   "items": 276
   },
   {
    "id": "carta-vinos",
