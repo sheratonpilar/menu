@@ -1,7 +1,7 @@
 {
  "carta": {
   "id": "la-federala",
-  "nombre": "La Federala",
+  "nombre": "La Federala Parrilla",
   "tema": "dg",
   "logo": "la-federala.svg",
   "idiomas": [
@@ -9,7 +9,7 @@
    "en",
    "pt"
   ],
-  "actualizado": "2026-12-11T17:10:07.842Z",
+  "actualizado": "2026-12-15T20:49:16.853Z",
   "ver_tambien": "",
   "descripcion": {
    "es": "El estilo único del campo argentino.",
@@ -338,7 +338,7 @@
       "pt": "Salada de batatas e ovos"
      },
      "descripcion": {
-      "es": "Ensalada de papa, huevo y mayonesa de hiervas.",
+      "es": "Ensalada de papa, huevo y mayonesa de hierbas.",
       "en": "Potato and egg salad with herb mayonnaise.",
       "pt": "Salada de batatas e ovos com maionese de ervas."
      },
@@ -714,9 +714,9 @@
       "pt": "Menu romântico de 3 etapas para 2 pessoas"
      },
      "descripcion": {
-      "es": "*ENTRADAS*\n**Mediterránea** (sugerencia)\nBurratina, prosciutto 12 meses, tomates asados y focaccia de tomate.\n**Cuore milano** (vegetariano)\nMozzarella apanada con pomodoro.\n**Langostinos Crocantes**\nLangostinos en panko con cremoso de palta.\n\n*PRINCIPALES*\n**Risotto di zucca** (vegetariano / sin tacc)\nRisotto cremoso de cabutia, parmesano y aceite de oliva primera prensada. \n**Lomo** (sugerencia / sin tacc)\nCilindro de lomo envuelto en bacon, puré de boniato delicado, dressing de hierbas verdes.\n**Sorrentinos** (sugerencia)\nSorrentinos de jamón y queso con panna champiñón.\n\n*POSTRES*\n**Copa Nutella**\nMousse de Nutella, bombón crocante de maní, crocante de canela, baño espejo y frambuesas.\n**Dulce de Leche**\nCrepes de dulce de leche con helado de ddl y su salsa.\n**Helado**\nCrema americana, vainilla, chocolate, ddl, limón, frutilla al agua.\n\n*BEBIDAS*\nVino Trumpeter Cabernet o Chardonnay, bebidas sin alcohol y café.",
-      "en": "*STARTERS*\n**Mediterranean** (chef's recommendation)\nBurratina, 12-month-aged prosciutto, roasted tomatoes and tomato focaccia.\n**Cuore Milano** (vegetarian)\nBreaded mozzarella with pomodoro.\n**Crispy Prawns**\nPanko-crusted prawns with creamy avocado.\n\n*MAIN COURSES*\n**Risotto di Zucca** (vegetarian / celiac)\nCreamy kabocha squash risotto with Parmesan and first-press olive oil.\n**Tenderloin** (chef's recommendation / celiac)\nBacon-wrapped beef tenderloin, delicate sweet potato purée and green herb dressing.\n**Sorrentinos** (chef's recommendation)\nSorrentinos filled with ham and cheese with a creamy mushroom panna sauce.\n\n*DESSERTS*\n**Nutella Cup**\nNutella mousse, crunchy peanut bonbon, cinnamon crunch, mirror glaze and raspberries.\n**Dulce de Leche**\nDulce de leche crêpes with dulce de leche ice cream and its sauce.\n**Ice Cream**\nAmerican cream, vanilla, chocolate, dulce de leche, lemon and strawberry sorbet.\n\n*BEVERAGES*\nTrumpeter Cabernet or Chardonnay, non-alcoholic beverages and coffee.",
-      "pt": "*ENTRADAS*\n**Mediterrânea** (sugestão)\nBurratina, presunto cru maturado por 12 meses, tomates assados e focaccia de tomate.\n**Cuore Milano** (vegetariano)\nMuçarela empanada com pomodoro.\n**Camarões Crocantes**\nCamarões empanados em panko com creme de abacate.\n\n*PRINCIPAIS*\n**Risotto di Zucca** (vegetariano/ celíaco)\nRisoto cremoso de cabotiá, parmesão e azeite de oliva de primeira prensagem.\n**Filé Mignon** (sugestão / celíaco)\nCilindro de filé mignon envolto em bacon, delicado purê de batata-doce e molho de ervas verdes.\n**Sorrentinos** (sugestão)\nSorrentinos recheados com presunto e queijo, com molho panna cremoso de cogumelos.\n\n*SOBREMESAS*\n**Taça de Nutella**\nMousse de Nutella, bombom crocante de amendoim, crocante de canela, cobertura espelhada e framboesas.\n**Dulce de Leche**\nCrepes de doce de leite com sorvete de doce de leite e seu molho.\n**Sorvete**\nCreme americano, baunilha, chocolate, doce de leite, limão e sorvete de morango à base de água.\n\n*BEBIDAS*\nVinho Trumpeter Cabernet ou Chardonnay, bebidas não alcoólicas e café."
+      "es": "*ENTRADAS*\n**Caesar** (vegetariano)\nMix de verdes, parmesano, bacon, croutons y aderezo caesar. Adicional de ave a elección.\n**Empanadas**\n2 empanadas de carne cortada a cuchillo.\n**Provoleta tradicional** (vegetariano)\ncon hiervas de nuestra huérta.\n\n*PRINCIPALES*\n**Vacío**\ncon papas cuñas provenzal, cherrys y criolla.\n**Pata y muslo rellena**\ncon puré de boniato y crocante de batata.\n**Brochette vegetariano** (vegetariano)\nBrochette de vegetales sobre zócalo de maíz, puré de boniato, crocante de batata y pesto de hierbas.\n\n*POSTRES*\n**Helado de crema americana con mix de frutos rojos.**\n**Flan con dulce de leche**\n**Helado**\nCrema americana, vainilla, chocolate, ddl, limón, frutilla al agua.\n\n*BEBIDAS*\nVino Trumpeter Cabernet o Chardonnay, bebidas sin alcohol y café.",
+      "en": "*STARTERS*\n**Caesar Salad**\nMixed greens, Parmesan cheese, bacon, croutons and Caesar dressing. Optional chicken add-on.\n**Empanadas**\nTwo hand-cut beef empanadas.\n**Traditional Provoleta**\nGrilled provolone cheese with herbs from our garden.\n\n*MAIN COURSES*\n**Flank Steak**\nServed with Provençal potato wedges, cherry tomatoes and criolla sauce.\n**Stuffed Chicken Leg and Thigh**\nServed with sweet potato purée and crispy sweet potato.\n**Vegetable Skewer** (Vegetarian)\nVegetable skewer on a corn base, served with sweet potato purée, crispy sweet potato and herb pesto.\n\n*DESSERTS*\n**Sweet Cream Ice Cream with Mixed Berries.**\n**Flan with Dulce de Leche**\n**Ice Cream**\nSweet cream, vanilla, chocolate, dulce de leche, lemon sorbet and strawberry sorbet.\n\n*BEVERAGES*\nTrumpeter Cabernet or Chardonnay wine, non-alcoholic beverages and coffee.",
+      "pt": "*ENTRADAS*\n**Salada Caesar**\nMix de folhas verdes, queijo parmesão, bacon, croutons e molho Caesar. Adicional opcional de frango.\n**Empanadas**\nDuas empanadas de carne bovina cortada à faca.\n**Provoleta Tradicional**\nQueijo provolone grelhado com ervas da nossa horta.\n\n*PRATOS PRINCIPAIS*\n**Fraldinha**\nAcompanhada de batatas rústicas à provençal, tomates-cereja e molho criollo.\n**Coxa e Sobrecoxa de Frango Recheadas**\nAcompanhadas de purê de batata-doce e crocante de batata-doce.\n**Espetinho de Legumes** (Vegetariano)\nEspetinho de legumes sobre uma base de milho, acompanhado de purê de batata-doce, crocante de batata-doce e pesto de ervas.\n\n*SOBREMESAS*\n**Sorvete de Creme com Mix de Frutas Vermelhas.**\n**Pudim com Doce de Leite**\n**Sorvete**\nCreme, baunilha, chocolate, doce de leite, sorbet de limão e sorbet de morango.\n\n*BEBIDAS*\nVinho Trumpeter Cabernet ou Chardonnay, bebidas não alcoólicas e café."
      },
      "precio": 205000,
      "tags": []
@@ -843,17 +843,6 @@
      },
      "descripcion": {},
      "precio": 12000,
-     "tags": []
-    },
-    {
-     "id": "cafe-jarrito",
-     "nombre": {
-      "es": "Café espresso en jarrito",
-      "en": "Espresso in a small cup",
-      "pt": "Café espresso na xícara pequena"
-     },
-     "descripcion": {},
-     "precio": 9900,
      "tags": []
     },
     {
