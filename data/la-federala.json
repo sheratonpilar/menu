@@ -9,7 +9,7 @@
    "en",
    "pt"
   ],
-  "actualizado": "2026-12-17T15:33:32.760Z",
+  "actualizado": "2026-12-17T19:21:39.830Z",
   "ver_tambien": "",
   "descripcion": {
    "es": "El estilo único del campo argentino.",
@@ -227,7 +227,9 @@
      },
      "descripcion": {},
      "precio": 70000,
-     "tags": []
+     "tags": [
+      "SIN_TACC"
+     ]
     },
     {
      "id": "chorizo",
@@ -254,7 +256,8 @@
      },
      "precio": 34000,
      "tags": [
-      "VEGETARIANO"
+      "VEGETARIANO",
+      "SIN_TACC"
      ]
     },
     {
@@ -271,7 +274,8 @@
      },
      "precio": 39000,
      "tags": [
-      "VEGETARIANO"
+      "VEGETARIANO",
+      "SIN_TACC"
      ]
     }
    ]
@@ -361,7 +365,8 @@
      },
      "precio": 38000,
      "tags": [
-      "VEGETARIANO"
+      "VEGETARIANO",
+      "SIN_TACC"
      ]
     },
     {
@@ -421,7 +426,9 @@
       "pt": "Filé mignon envolto em bacon, acompanhado de purê rústico de batatas e cogumelos."
      },
      "precio": 59000,
-     "tags": []
+     "tags": [
+      "SIN_TACC"
+     ]
     },
     {
      "id": "asado-tira",
@@ -527,7 +534,8 @@
      },
      "precio": 54000,
      "tags": [
-      "VEGETARIANO"
+      "VEGETARIANO",
+      "SIN_TACC"
      ]
     }
    ]
@@ -666,7 +674,9 @@
       "pt": "Servida com sorvete de creme."
      },
      "precio": 26000,
-     "tags": []
+     "tags": [
+      "SIN_TACC"
+     ]
     },
     {
      "id": "crepes-lf",
@@ -714,9 +724,9 @@
       "pt": "Menu romântico de 3 etapas para 2 pessoas"
      },
      "descripcion": {
-      "es": "*ENTRADAS*\n**Caesar** (vegetariano)\nMix de verdes, parmesano, bacon, croutons y aderezo caesar. Adicional de ave a elección.\n**Empanadas**\n2 empanadas de carne cortada a cuchillo.\n**Provoleta tradicional** (vegetariano)\ncon hierbas de nuestra huérta.\n\n*PRINCIPALES*\n**Vacío**\ncon papas cuñas provenzal, cherrys y criolla.\n**Pata y muslo rellena**\ncon puré de boniato y crocante de batata.\n**Brochette vegetariano** (vegetariano)\nBrochette de vegetales sobre zócalo de maíz, puré de boniato, crocante de batata y pesto de hierbas.\n\n*POSTRES*\n**Helado de crema americana con mix de frutos rojos.**\n**Flan con dulce de leche y crema**\n**Helado**\nCrema americana, vainilla, chocolate, ddl, limón, frutilla al agua.\n\n*BEBIDAS*\nVino Trumpeter Cabernet o Chardonnay, bebidas sin alcohol y café.",
-      "en": "*STARTERS*\n**Caesar Salad**\nMixed greens, Parmesan cheese, bacon, croutons and Caesar dressing. Optional chicken add-on.\n**Empanadas**\nTwo hand-cut beef empanadas.\n**Traditional Provoleta**\nGrilled provolone cheese with herbs from our garden.\n\n*MAIN COURSES*\n**Flank Steak**\nServed with Provençal potato wedges, cherry tomatoes and criolla sauce.\n**Stuffed Chicken Leg and Thigh**\nServed with sweet potato purée and crispy sweet potato.\n**Vegetable Skewer** (Vegetarian)\nVegetable skewer on a corn base, served with sweet potato purée, crispy sweet potato and herb pesto.\n\n*DESSERTS*\n**Sweet Cream Ice Cream with Mixed Berries.**\n**Flan with Dulce de Leche**\n**Ice Cream**\nSweet cream, vanilla, chocolate, dulce de leche, lemon sorbet and strawberry sorbet.\n\n*BEVERAGES*\nTrumpeter Cabernet or Chardonnay wine, non-alcoholic beverages and coffee.",
-      "pt": "*ENTRADAS*\n**Salada Caesar**\nMix de folhas verdes, queijo parmesão, bacon, croutons e molho Caesar. Adicional opcional de frango.\n**Empanadas**\nDuas empanadas de carne bovina cortada à faca.\n**Provoleta Tradicional**\nQueijo provolone grelhado com ervas da nossa horta.\n\n*PRATOS PRINCIPAIS*\n**Fraldinha**\nAcompanhada de batatas rústicas à provençal, tomates-cereja e molho criollo.\n**Coxa e Sobrecoxa de Frango Recheadas**\nAcompanhadas de purê de batata-doce e crocante de batata-doce.\n**Espetinho de Legumes** (Vegetariano)\nEspetinho de legumes sobre uma base de milho, acompanhado de purê de batata-doce, crocante de batata-doce e pesto de ervas.\n\n*SOBREMESAS*\n**Sorvete de Creme com Mix de Frutas Vermelhas.**\n**Pudim com Doce de Leite**\n**Sorvete**\nCreme, baunilha, chocolate, doce de leite, sorbet de limão e sorbet de morango.\n\n*BEBIDAS*\nVinho Trumpeter Cabernet ou Chardonnay, bebidas não alcoólicas e café."
+      "es": "*ENTRADAS*\n**Caesar** (vegetariano)\nMix de verdes, parmesano, bacon, croutons y aderezo caesar. Adicional de ave a elección.\n**Empanadas**\n2 empanadas de carne cortada a cuchillo.\n**Provoleta tradicional** (vegetariano / sin tacc)\ncon hierbas de nuestra huérta.\n\n*PRINCIPALES*\n**Lomo** (sin tacc)\nen abrigo de panceta con rústico de papa y hongos.\n**Pata y muslo rellena**\ncon puré de boniato y crocante de batata.\n**Brochette vegetariano** (vegetariano / sin tacc)\nBrochette de vegetales sobre zócalo de maíz, puré de boniato, crocante de batata y pesto de hierbas.\n\n*POSTRES*\n**Helado de crema americana con mix de frutos rojos.**\n**Flan con dulce de leche y crema**\n**Helado**\nCrema americana, vainilla, chocolate, ddl, limón, frutilla al agua.\n\n*BEBIDAS*\nVino Trumpeter Cabernet o Chardonnay, bebidas sin alcohol y café.",
+      "en": "*STARTERS*\n**Caesar Salad**\nMixed greens, Parmesan cheese, bacon, croutons and Caesar dressing. Optional chicken add-on.\n**Empanadas**\nTwo hand-cut beef empanadas.\n**Traditional Provoleta** (gluten-free)\nGrilled provolone cheese with herbs from our garden.\n\n*MAIN COURSES*\n**Beef tenderloin** (gluten-free)\nBacon-wrapped beef tenderloin with rustic mashed potatoes and mushrooms.\n**Stuffed Chicken Leg and Thigh**\nServed with sweet potato purée and crispy sweet potato.\n**Vegetable Skewer** (Vegetarian / gluten-free)\nVegetable skewer on a corn base, served with sweet potato purée, crispy sweet potato and herb pesto.\n\n*DESSERTS*\n**Sweet Cream Ice Cream with Mixed Berries.**\n**Flan with Dulce de Leche**\n**Ice Cream**\nSweet cream, vanilla, chocolate, dulce de leche, lemon sorbet and strawberry sorbet.\n\n*BEVERAGES*\nTrumpeter Cabernet or Chardonnay wine, non-alcoholic beverages and coffee.",
+      "pt": "*ENTRADAS*\n**Salada Caesar**\nMix de folhas verdes, queijo parmesão, bacon, croutons e molho Caesar. Adicional opcional de frango.\n**Empanadas**\nDuas empanadas de carne bovina cortada à faca.\n**Provoleta Tradicional** (sem glúten)\nQueijo provolone grelhado com ervas da nossa horta.\n\n*PRATOS PRINCIPAIS*\n**Filé mignon** (sem glúten)\nFilé mignon envolto em bacon, acompanhado de purê rústico de batatas e cogumelos.\n**Coxa e Sobrecoxa de Frango Recheadas**\nAcompanhadas de purê de batata-doce e crocante de batata-doce.\n**Espetinho de Legumes** (Vegetariano / sem glúten)\nEspetinho de legumes sobre uma base de milho, acompanhado de purê de batata-doce, crocante de batata-doce e pesto de ervas.\n\n*SOBREMESAS*\n**Sorvete de Creme com Mix de Frutas Vermelhas.**\n**Pudim com Doce de Leite**\n**Sorvete**\nCreme, baunilha, chocolate, doce de leite, sorbet de limão e sorbet de morango.\n\n*BEBIDAS*\nVinho Trumpeter Cabernet ou Chardonnay, bebidas não alcoólicas e café."
      },
      "precio": 205000,
      "tags": []
