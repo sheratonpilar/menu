@@ -9,7 +9,7 @@
    "en",
    "pt"
   ],
-  "actualizado": "2026-12-17T19:21:39.829Z",
+  "actualizado": "2026-12-23T17:57:23.966Z",
   "ver_tambien": "carta-vinos",
   "descripcion": {
    "es": "Buffet internacional para disfrutar del desayuno, almuerzo y/o cena con magnifica vista a los jardines del hotel. Disponible para huéspedes y público general.",
@@ -142,9 +142,9 @@
    },
    "foto": "desayuno-lv.jpg",
    "nota": {
-    "es": "**Horarios: Días de Semana 6:30 a 10:00 hs | Fines de Semana 7:00 a 10:30 hs.** \n\n| OPCIONES FRÍAS: medialunas de manteca y grasa, cuadraditos dulces, pastelería, variedad de panes y tostadas, espejo de quesos y fiambres, cereales, frutos secos, frutas, compotas, yogourts, mermeladas, dispenser de Nutella, manteca y queso crema. \n| OPCIONES CALIENTES: salchichas, huevos revueltos, panceta, jamón y avena. \n| INFUSIONES: café, leche, té, chocolatada, jugos y aguas.",
-    "en": "**Hours: Weekdays 6:30 to 10:00 am | Weekends 7:00 to 10:30 am.**\n\n| COLD OPTIONS: butter and lard croissants, sweet pastries, assorted pastries, variety of\nbreads and toast, selection of cheeses and cold cuts, cereals, nuts, fruits, compotes,\nyogurts, jams, Nutella dispenser, butter and cream cheese.\n| HOT OPTIONS: sausages, scrambled eggs, bacon, ham and oatmeal.\n| BEVERAGES: coffee, milk, tea, hot chocolate, juices and water.",
-    "pt": "**Horários: Dias de semana das 6h30 às 10h | Fins de semana das 7h às 10h30.**\n\n| OPÇÕES FRIAS: medialunas de manteiga e gordura, quadradinhos doces, confeitaria, variedade de\npães e torradas, seleção de queijos e frios, cereais, frutos secos, frutas, compotas,\niogurtes, geleias, dispenser de Nutella, manteiga e cream cheese.\n| OPÇÕES QUENTES: salsichas, ovos mexidos, bacon, presunto e aveia.\n| BEBIDAS: café, leite, chá, chocolate quente, sucos e água."
+    "es": "**Horarios: Días de Semana 6:30 a 10:00 hs | Fines de Semana 7:00 a 10:30 hs.** \n**Del 1/1 al 21/2/2027: todos los días de 7:00 a 10:30 hs. Del 22 al 28/2/2027: todos los días de 6:30 a 10:30 hs.**\n\n| OPCIONES FRÍAS: medialunas de manteca y grasa, cuadraditos dulces, pastelería, variedad de panes y tostadas, espejo de quesos y fiambres, cereales, frutos secos, frutas, compotas, yogourts, mermeladas, dispenser de Nutella, manteca y queso crema. \n| OPCIONES CALIENTES: salchichas, huevos revueltos, panceta, jamón y avena. \n| INFUSIONES: café, leche, té, chocolatada, jugos y aguas.",
+    "en": "**Hours: Weekdays 6:30 to 10:00 am | Weekends 7:00 to 10:30 am.**\n**January 1 to February 21, 2027: every day from 7:00 to 10:30 am. February 22 to 28, 2027: every day from 6:30 to 10:30 am.**\n\n| COLD OPTIONS: butter and lard croissants, sweet pastries, assorted pastries, variety of\nbreads and toast, selection of cheeses and cold cuts, cereals, nuts, fruits, compotes,\nyogurts, jams, Nutella dispenser, butter and cream cheese.\n| HOT OPTIONS: sausages, scrambled eggs, bacon, ham and oatmeal.\n| BEVERAGES: coffee, milk, tea, hot chocolate, juices and water.",
+    "pt": "**Horários: Dias de semana das 6h30 às 10h | Fins de semana das 7h às 10h30.**\n**De 1º de janeiro a 21 de fevereiro de 2027: todos os dias, das 7h às 10h30. De 22 a 28 de fevereiro de 2027: todos os dias, das 6h30 às 10h30.**\n\n| OPÇÕES FRIAS: medialunas de manteiga e gordura, quadradinhos doces, confeitaria, variedade de\npães e torradas, seleção de queijos e frios, cereais, frutos secos, frutas, compotas,\niogurtes, geleias, dispenser de Nutella, manteiga e cream cheese.\n| OPÇÕES QUENTES: salsichas, ovos mexidos, bacon, presunto e aveia.\n| BEBIDAS: café, leite, chá, chocolate quente, sucos e água."
    },
    "items": [
     {
@@ -193,9 +193,9 @@
       "pt": "Adultos com vinho"
      },
      "descripcion": {
-      "es": "Incluye exquisita variedad de entradas, platos principales y postres de la cocina internacional, vino Trumpeter Cabernet Sauvignon o Chardonnay, bebidas sin alcohol y café durante el servicio. Estacionamiento bonificado por 2 horas y media.",
-      "en": "Includes an exquisite variety of international cuisine appetizers, main courses and desserts, Trumpeter Cabernet Sauvignon or Chardonnay wine, non-alcoholic beverages and coffee throughout the service. Complimentary parking for two and a half hours.",
-      "pt": "Inclui uma requintada variedade de entradas, pratos principais e sobremesas da culinária internacional, vinho Trumpeter Cabernet Sauvignon ou Chardonnay, bebidas não alcoólicas e café durante o serviço. Estacionamento gratuito por duas horas e meia."
+      "es": "Incluye exquisita variedad de entradas, platos principales y postres de la cocina internacional, vino Trumpeter Cabernet Sauvignon o Chardonnay, bebidas sin alcohol y café durante el servicio. Estacionamiento bonificado por 3 horas.",
+      "en": "Includes an exquisite variety of international cuisine appetizers, main courses and desserts, Trumpeter Cabernet Sauvignon or Chardonnay wine, non-alcoholic beverages and coffee throughout the service. Complimentary parking for three hours.",
+      "pt": "Inclui uma requintada variedade de entradas, pratos principais e sobremesas da culinária internacional, vinho Trumpeter Cabernet Sauvignon ou Chardonnay, bebidas não alcoólicas e café durante o serviço. Estacionamento gratuito por três horas."
      },
      "precio": 85000,
      "tags": []
@@ -208,9 +208,9 @@
       "pt": "Adultos sem vinho"
      },
      "descripcion": {
-      "es": "Incluye exquisita variedad de entradas, platos principales y postres de la cocina internacional, bebidas sin alcohol y café durante el servicio. Estacionamiento bonificado por 2 horas y media.",
-      "en": "Includes an exquisite variety of international cuisine appetizers, main courses and desserts, as well as non-alcoholic beverages and coffee during the service. Complimentary parking for two and a half hours.",
-      "pt": "Inclui uma requintada variedade de entradas, pratos principais e sobremesas da culinária internacional, além de bebidas não alcoólicas e café durante o serviço. Estacionamento gratuito por duas horas e meia."
+      "es": "Incluye exquisita variedad de entradas, platos principales y postres de la cocina internacional, bebidas sin alcohol y café durante el servicio. Estacionamiento bonificado por 3 horas.",
+      "en": "Includes an exquisite variety of international cuisine appetizers, main courses and desserts, as well as non-alcoholic beverages and coffee during the service. Complimentary parking for three hours.",
+      "pt": "Inclui uma requintada variedade de entradas, pratos principais e sobremesas da culinária internacional, além de bebidas não alcoólicas e café durante o serviço. Estacionamento gratuito por três horas."
      },
      "precio": 72000,
      "tags": []
@@ -223,9 +223,9 @@
       "pt": "Crianças (4 a 12 anos)"
      },
      "descripcion": {
-      "es": "Incluye extensa variedad de opciones dulces, saladas y bebidas sin alcohol durante el servicio. Contamos con silla alta para niños en caso de ser necesario. Menores de 3 años no abonan.",
-      "en": "Includes an extensive variety of sweet and savory options, as well as non-alcoholic beverages throughout the service. High chairs for children are available upon request. Children under 3 years old eat free of charge.",
-      "pt": "Inclui uma ampla variedade de opções doces e salgadas, além de bebidas não alcoólicas durante o serviço. Temos cadeiras altas para crianças, caso seja necessário. Crianças menores de 3 anos não pagam."
+      "es": "Incluye extensa variedad de opciones dulces, saladas y bebidas sin alcohol durante el servicio. Contamos con silla alta para niños en caso de ser necesario. Menores de 4 años no abonan.",
+      "en": "Includes an extensive variety of sweet and savory options, as well as non-alcoholic beverages throughout the service. High chairs for children are available upon request. Children under 4 years old eat free of charge.",
+      "pt": "Inclui uma ampla variedade de opções doces e salgadas, além de bebidas não alcoólicas durante o serviço. Temos cadeiras altas para crianças, caso seja necessário. Crianças menores de 4 anos não pagam."
      },
      "precio": 39000,
      "tags": []
@@ -254,9 +254,9 @@
       "pt": "Adultos com vinho"
      },
      "descripcion": {
-      "es": "Incluye exquisita variedad de entradas, platos principales y postres de la cocina internacional, vino Trumpeter Cabernet Sauvignon o Chardonnay, bebidas sin alcohol y café durante el servicio. Estacionamiento bonificado por 2 horas y media.",
-      "en": "Includes an exquisite variety of international cuisine appetizers, main courses and desserts, Trumpeter Cabernet Sauvignon or Chardonnay wine, non-alcoholic beverages and coffee throughout the service. Complimentary parking for two and a half hours.",
-      "pt": "Inclui uma requintada variedade de entradas, pratos principais e sobremesas da culinária internacional, vinho Trumpeter Cabernet Sauvignon ou Chardonnay, bebidas não alcoólicas e café durante o serviço. Estacionamento gratuito por duas horas e meia."
+      "es": "Incluye exquisita variedad de entradas, platos principales y postres de la cocina internacional, vino Trumpeter Cabernet Sauvignon o Chardonnay, bebidas sin alcohol y café durante el servicio. Estacionamiento bonificado por 3 horas.",
+      "en": "Includes an exquisite variety of international cuisine appetizers, main courses and desserts, Trumpeter Cabernet Sauvignon or Chardonnay wine, non-alcoholic beverages and coffee throughout the service. Complimentary parking for three hours.",
+      "pt": "Inclui uma requintada variedade de entradas, pratos principais e sobremesas da culinária internacional, vinho Trumpeter Cabernet Sauvignon ou Chardonnay, bebidas não alcoólicas e café durante o serviço. Estacionamento gratuito por três horas."
      },
      "precio": 73000,
      "tags": []
@@ -269,9 +269,9 @@
       "pt": "Adultos sem vinho"
      },
      "descripcion": {
-      "es": "Incluye exquisita variedad de entradas, platos principales y postres de la cocina internacional, bebidas sin alcohol y café durante el servicio. Estacionamiento bonificado por 2 horas y media.",
-      "en": "Includes an exquisite variety of international cuisine appetizers, main courses and desserts, as well as non-alcoholic beverages and coffee during the service. Complimentary parking for two and a half hours.",
-      "pt": "Inclui uma requintada variedade de entradas, pratos principais e sobremesas da culinária internacional, além de bebidas não alcoólicas e café durante o serviço. Estacionamento gratuito por duas horas e meia."
+      "es": "Incluye exquisita variedad de entradas, platos principales y postres de la cocina internacional, bebidas sin alcohol y café durante el servicio. Estacionamiento bonificado por 3 horas.",
+      "en": "Includes an exquisite variety of international cuisine appetizers, main courses and desserts, as well as non-alcoholic beverages and coffee during the service. Complimentary parking for three hours.",
+      "pt": "Inclui uma requintada variedade de entradas, pratos principais e sobremesas da culinária internacional, além de bebidas não alcoólicas e café durante o serviço. Estacionamento gratuito por três horas."
      },
      "precio": 60000,
      "tags": []
@@ -284,9 +284,9 @@
       "pt": "Crianças (4 a 12 anos)"
      },
      "descripcion": {
-      "es": "Incluye extensa variedad de opciones dulces, saladas y bebidas sin alcohol durante el servicio. Contamos con silla alta para niños en caso de ser necesario. Menores de 3 años no abonan.",
-      "en": "Includes an extensive variety of sweet and savory options, as well as non-alcoholic beverages throughout the service. High chairs for children are available upon request. Children under 3 years old eat free of charge.",
-      "pt": "Inclui uma ampla variedade de opções doces e salgadas, além de bebidas não alcoólicas durante o serviço. Temos cadeiras altas para crianças, caso seja necessário. Crianças menores de 3 anos não pagam."
+      "es": "Incluye extensa variedad de opciones dulces, saladas y bebidas sin alcohol durante el servicio. Contamos con silla alta para niños en caso de ser necesario. Menores de 4 años no abonan.",
+      "en": "Includes an extensive variety of sweet and savory options, as well as non-alcoholic beverages throughout the service. High chairs for children are available upon request. Children under 4 years old eat free of charge.",
+      "pt": "Inclui uma ampla variedade de opções doces e salgadas, além de bebidas não alcoólicas durante o serviço. Temos cadeiras altas para crianças, caso seja necessário. Crianças menores de 4 anos não pagam."
      },
      "precio": 35000,
      "tags": []
